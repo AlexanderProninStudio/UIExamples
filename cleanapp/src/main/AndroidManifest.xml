@@ -9,7 +9,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.UIExamples">
         <activity
-            android:name=".MainActivity"
+            android:name=".presentation.main.MainActivity"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.UIExamples">
@@ -19,6 +19,8 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".presentation.second.SecondActivity"/>
+        <activity android:name=".presentation.third.ThirdActivity"/>
     </application>
 
 </manifest>

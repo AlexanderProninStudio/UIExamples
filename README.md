@@ -2,6 +2,12 @@
 
 Учебный комплект: два Android-проекта для сравнения подходов к UI и архитектуре.
 
+## Что демонстрирует
+- `findViewById` — как выглядел код раньше (явные вызовы findViewById).
+- `ViewBinding` — типобезопасный доступ к view без кастов.
+- `Jetpack Compose` — декларативный UI.
+- `Clean Architecture` —  это разделение программы на слои, где каждый отвечает только за свою задачу, а изменения или замены одной части не влияют на остальные.
+
 ### Cлайды
 ![Слайд 1](img/UIExamplesPresentation1.png)
 ![Слайд 2](img/UIExamplesPresentation2.png)
@@ -24,16 +30,10 @@ UIExamples/
 1. Скачайте и распакуйте архив `UIExamples.zip`.
 2. В Android Studio выберите **Open** и укажите папку `SimpleApp` или `CleanApp`.
 3. Если Android Studio спросит об обновлении Gradle или плагинов — согласитесь. Рекомендуемая версия Android Studio: Narwhal 2025.1.3.
-4. В `SimpleApp` откройте `app/src/main/kotlin/com/example/simpleapp` и посмотрите `MainActivity.kt`, `SecondActivity.kt`, `ThirdActivity.kt`.
-5. В `CleanApp` откройте `app/src/main/kotlin/com/example/cleanapp` и посмотрите слои `domain`, `data`, `presentation`.
+4. В `SimpleApp` откройте `app/src/main/kotlin/ru/alexpronin/simpleapp` и посмотрите `MainActivity.kt`, `SecondActivity.kt`, `ThirdActivity.kt`.
+5. В `CleanApp` откройте `app/src/main/kotlin/ru/alexpronin/cleanapp` и посмотрите слои `domain`, `data`, `presentation`.
 6. Запустите приложение на эмуляторе или устройстве: `MainActivity` в каждом проекте — точка входа.
    (В верхнем меню Android Studio, рядом с кнопкой "Run", выберите, какой модуль запускать: simpleapp или cleanapp.)
-
-## Что демонстрирует
-- `findViewById` — как выглядел код раньше (явные вызовы findViewById).
-- `ViewBinding` — типобезопасный доступ к view без кастов.
-- `Jetpack Compose` — декларативный UI.
-- Clean Architecture — вынесение логики в `use case` и `repository`.
 
 ## Лицензия
 
