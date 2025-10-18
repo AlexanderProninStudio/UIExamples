@@ -10,7 +10,6 @@
 
 ### Cлайды
 ![Слайд 1](img/UIExamplesPresentation1.png)
-![Слайд 2](img/UIExamplesPresentation2.png)
 ![Слайд 3](img/UIExamplesPresentation3.png)
 ![Слайд 4](img/UIExamplesPresentation4.png)
 ![Слайд 5](img/UIExamplesPresentation5.png)
