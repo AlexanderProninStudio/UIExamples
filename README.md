@@ -26,8 +26,8 @@ UIExamples/
  └─ LICENSE
 
 ## Как открыть в Android Studio 
-1. Скачайте и распакуйте архив `UIExamples.zip`.
-2. В Android Studio выберите **Open** и укажите папку `SimpleApp` или `CleanApp`.
+1. Скачайте и распакуйте архив `UIExamples-master.zip`.
+2. В Android Studio выберите **Open** и укажите папку `UIExamples-master`.
 3. Если Android Studio спросит об обновлении Gradle или плагинов — согласитесь. Рекомендуемая версия Android Studio: Narwhal 2025.1.3.
 4. В `SimpleApp` откройте `app/src/main/kotlin/ru/alexpronin/simpleapp` и посмотрите `MainActivity.kt`, `SecondActivity.kt`, `ThirdActivity.kt`.
 5. В `CleanApp` откройте `app/src/main/kotlin/ru/alexpronin/cleanapp` и посмотрите слои `domain`, `data`, `presentation`.
